@@ -1,4 +1,4 @@
-export default function GaugeCard() {
+export default function GaugeCard({ value }: { value: string }) {
   return (
     <div className="flex flex-col items-center justify-center">
       <div className="relative w-56 h-56">
@@ -8,7 +8,7 @@ export default function GaugeCard() {
         <div className="absolute inset-0 flex flex-col items-center justify-center">
           <p className="text-sm opacity-70">Água consumida</p>
 
-          <h1 className="text-5xl font-bold mt-2">45L</h1>
+          <h1 className="text-5xl font-bold mt-2">{value}</h1>
         </div>
       </div>
 
